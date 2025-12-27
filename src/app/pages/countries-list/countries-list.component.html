@@ -1,0 +1,42 @@
+<div class="toolbar">
+  <h2>Countries</h2>
+
+  <div class="view-toggle">
+    <button
+      mat-icon-button
+      [color]="viewMode === 'cards' ? 'primary' : undefined"
+      (click)="setMode('cards')"
+      aria-label="Vista tarjetas"
+    >
+      <mat-icon>grid_view</mat-icon>
+    </button>
+
+    <button
+      mat-icon-button
+      [color]="viewMode === 'table' ? 'primary' : undefined"
+      (click)="setMode('table')"
+      aria-label="Vista tabla"
+    >
+      <mat-icon>table_rows</mat-icon>
+    </button>
+  </div>
+</div>
+
+@if(loading){
+<mat-spinner></mat-spinner>
+} @else { @if (viewMode === 'cards') {
+<div class="cards-grid animate-in">
+  @for (c of countries; track c.cca3) {
+  <app-country-card [country]="c" (select)="goDetail($event)">
+  </app-country-card>
+  }
+</div>
+} @else {
+<div class="animate-in">
+  <app-country-grid
+    class="grid"
+    [countries]="countries"
+    (rowClick)="goDetail($event)"
+  ></app-country-grid>
+</div>
+} }

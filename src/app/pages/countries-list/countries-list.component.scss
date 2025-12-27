@@ -1,0 +1,25 @@
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  color: rgb(62, 65, 61);
+  margin: 0 10px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 8px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+
+  align-items: stretch;
+}

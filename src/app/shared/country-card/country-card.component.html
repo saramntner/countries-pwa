@@ -1,0 +1,14 @@
+<div>
+  <mat-card (click)="onClick()">
+    <mat-card-title>
+      {{ country.name.common }}
+    </mat-card-title>
+
+    <img [src]="country.flags?.png" width="160" alt="Flag" />
+
+    <p>
+      @if (country.capital?.length) { Capital: {{ country.capital?.[0] }}
+      }
+    </p>
+  </mat-card>
+</div>

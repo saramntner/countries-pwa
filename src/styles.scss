@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+.animate-in {
+  animation: fadeIn 0.35s ease-in;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(224, 233, 222);
+}
