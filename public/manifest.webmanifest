@@ -1,9 +1,12 @@
 {
-  "name": "countries-pwa",
-  "short_name": "countries-pwa",
+  "name": "Countries Explorer",
+  "short_name": "Countries",
+  "description": "Explora países del mundo con información detallada y funcionamiento offline.",
   "display": "standalone",
-  "scope": "./",
-  "start_url": "./",
+  "start_url": "/",
+  "scope": "/",
+  "theme_color": "#1976d2",
+  "background_color": "#fafafa",
   "icons": [
     {
       "src": "icons/icon-72x72.png",
